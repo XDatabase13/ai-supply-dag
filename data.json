@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-11-28T07:31:18+09:00",
+    "generated_at": "2026-11-29T07:31:04+09:00",
     "status": "complete",
     "site_name": "生成AIサプライチェーンの有向グラフ"
   },
@@ -302,7 +302,7 @@
       "currency": "USD",
       "price": 73.61,
       "change_pct": -22.02,
-      "market_cap": 97166562265,
+      "market_cap": 97166561571,
       "date": "2026-11-25"
     },
     "ASML": {
