@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-05T07:31:10+09:00",
+    "generated_at": "2026-12-06T07:31:00+09:00",
     "status": "complete",
     "site_name": "生成AIサプライチェーンの有向グラフ"
   },
@@ -422,7 +422,7 @@
       "currency": "JPY",
       "price": 5979.0,
       "change_pct": -3.35,
-      "market_cap": 10856385500922,
+      "market_cap": 10859328304932,
       "date": "2026-12-04"
     },
     "7741.T": {
@@ -494,7 +494,7 @@
       "currency": "JPY",
       "price": 11435.0,
       "change_pct": -4.27,
-      "market_cap": 1670161120335,
+      "market_cap": 1670158730420,
       "date": "2026-12-04"
     },
     "5803.T": {
@@ -601,7 +601,7 @@
       "description": "ストレージ大手。AIの学習・推論に用いる大量のデータを保管する、DC向けの大容量ニアラインHDDを供給。",
       "currency": "USD",
       "price": 315.64,
-      "change_pct": -4.29,
+      "change_pct": -4.24,
       "market_cap": 118151402110,
       "date": "2026-12-04"
     },
