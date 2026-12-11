@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-11T07:31:10+09:00",
+    "generated_at": "2026-12-12T07:30:59+09:00",
     "status": "complete",
     "site_name": "生成AIサプライチェーンの有向グラフ"
   },
@@ -24,10 +24,10 @@
       "listed": true,
       "description": "検索大手。自社開発のAIモデル「Gemini」やカスタムチップ「TPU」を擁し、強力なAI基盤を提供。",
       "currency": "USD",
-      "price": 271.98,
-      "change_pct": -3.74,
-      "market_cap": 3343722255065,
-      "date": "2026-12-10"
+      "price": 268.85,
+      "change_pct": -1.15,
+      "market_cap": 3305241975036,
+      "date": "2026-12-11"
     },
     "Anthropic": {
       "name": "Anthropic",
@@ -48,10 +48,10 @@
       "listed": true,
       "description": "IT大手。OpenAIと深く提携し、クラウド「Azure」を通じて世界規模のAI計算インフラをモデル企業へ提供。",
       "currency": "USD",
-      "price": 441.6,
-      "change_pct": -3.56,
-      "market_cap": 3279407559489,
-      "date": "2026-12-10"
+      "price": 439.91,
+      "change_pct": -0.38,
+      "market_cap": 3266857272565,
+      "date": "2026-12-11"
     },
     "AMZN": {
       "name": "Amazon",
@@ -60,10 +60,10 @@
       "listed": true,
       "description": "クラウド（AWS）世界首位。膨大な計算資源と自社開発チップを揃え、AIモデル開発者や企業にインフラを提供。",
       "currency": "USD",
-      "price": 249.89,
-      "change_pct": -2.97,
-      "market_cap": 2702095124686,
-      "date": "2026-12-10"
+      "price": 252.39,
+      "change_pct": 1.0,
+      "market_cap": 2729127970451,
+      "date": "2026-12-11"
     },
     "ORCL": {
       "name": "Oracle",
@@ -72,10 +72,10 @@
       "listed": true,
       "description": "データベース大手。高速なクラウドインフラ（OCI）を展開し、大規模なGPUクラスターをAIモデル企業に供給。",
       "currency": "USD",
-      "price": 96.76,
-      "change_pct": -2.61,
-      "market_cap": 301669437191,
-      "date": "2026-12-10"
+      "price": 97.18,
+      "change_pct": 0.43,
+      "market_cap": 302978868861,
+      "date": "2026-12-11"
     },
     "CRWV": {
       "name": "CoreWeave",
@@ -84,10 +84,10 @@
       "listed": true,
       "description": "AI特化型クラウド。NVIDIA製GPUを大量に配備した高性能インフラを高速かつ柔軟にAI開発企業へ供給。",
       "currency": "USD",
-      "price": 43.93,
-      "change_pct": -6.41,
-      "market_cap": 24430603225,
-      "date": "2026-12-10"
+      "price": 40.75,
+      "change_pct": -7.24,
+      "market_cap": 22947373253,
+      "date": "2026-12-11"
     },
     "META": {
       "name": "Meta",
@@ -96,10 +96,10 @@
       "listed": true,
       "description": "SNS大手。オープンソースのAIモデル「Llama」を開発しつつ、膨大なGPUからなる巨大なインフラを自社運用。",
       "currency": "USD",
-      "price": 649.34,
-      "change_pct": -0.28,
-      "market_cap": 1659869763872,
-      "date": "2026-12-10"
+      "price": 687.34,
+      "change_pct": 5.85,
+      "market_cap": 1757006931486,
+      "date": "2026-12-11"
     },
     "SNPS": {
       "name": "Synopsys",
@@ -108,10 +108,10 @@
       "listed": true,
       "description": "半導体設計支援（EDA）ツール・IPの世界最大手。AI半導体の複雑な回路設計に不可欠なソフトウェアを供給。",
       "currency": "USD",
-      "price": 442.37,
-      "change_pct": -3.27,
-      "market_cap": 84282543319,
-      "date": "2026-12-10"
+      "price": 435.0,
+      "change_pct": -1.67,
+      "market_cap": 82878375000,
+      "date": "2026-12-11"
     },
     "CDNS": {
       "name": "Cadence",
@@ -120,10 +120,10 @@
       "listed": true,
       "description": "EDAおよび設計用IPの大手。AIアクセラレータや高帯域メモリの効率的な設計・検証システムを半導体企業へ供給。",
       "currency": "USD",
-      "price": 297.33,
-      "change_pct": -4.66,
-      "market_cap": 81581104385,
-      "date": "2026-12-10"
+      "price": 300.29,
+      "change_pct": 1.0,
+      "market_cap": 82393272254,
+      "date": "2026-12-11"
     },
     "NVDA": {
       "name": "NVIDIA",
@@ -132,10 +132,10 @@
       "listed": true,
       "description": "AI半導体（GPU）で圧倒的首位。ファブレスとして最先端アクセラレータを開発し、データセンター向けに供給。",
       "currency": "USD",
-      "price": 125.57,
-      "change_pct": -5.46,
-      "market_cap": 3032138782630,
-      "date": "2026-12-10"
+      "price": 127.53,
+      "change_pct": 1.56,
+      "market_cap": 3060719970703,
+      "date": "2026-12-11"
     },
     "AVGO": {
       "name": "Broadcom",
@@ -144,10 +144,10 @@
       "listed": true,
       "description": "通信・半導体大手。ハイパースケーラー向けにカスタムAIシリコン（ASIC）の開発や高速ネットワーク接続を供給。",
       "currency": "USD",
-      "price": 322.66,
-      "change_pct": 1.99,
-      "market_cap": 1540259429722,
-      "date": "2026-12-10"
+      "price": 350.8,
+      "change_pct": 8.72,
+      "market_cap": 1674589298370,
+      "date": "2026-12-11"
     },
     "AMD": {
       "name": "AMD",
@@ -156,10 +156,10 @@
       "listed": true,
       "description": "半導体大手。GPU「Instinct」シリーズを展開し、NVIDIAに対抗する高性能AIアクセラレータを市場に供給。",
       "currency": "USD",
-      "price": 407.45,
-      "change_pct": -6.94,
-      "market_cap": 674356487922,
-      "date": "2026-12-10"
+      "price": 420.28,
+      "change_pct": 3.15,
+      "market_cap": 695590957000,
+      "date": "2026-12-11"
     },
     "INTC": {
       "name": "Intel",
@@ -168,10 +168,10 @@
       "listed": true,
       "description": "半導体大手。AI向けCPUやアクセラレータを設計し、自社ファウンドリ（Intel Foundry）で外部企業向けの受託製造も展開。",
       "currency": "USD",
-      "price": 53.28,
-      "change_pct": -7.42,
-      "market_cap": 283183193511,
-      "date": "2026-12-10"
+      "price": 54.65,
+      "change_pct": 2.57,
+      "market_cap": 290464758110,
+      "date": "2026-12-11"
     },
     "MRVL": {
       "name": "Marvell",
@@ -180,10 +180,10 @@
       "listed": true,
       "description": "データインフラ半導体大手。AIデータセンター内部の高速通信用チップや、カスタムASIC設計プラットフォームを供給。",
       "currency": "USD",
-      "price": 145.17,
-      "change_pct": -5.66,
-      "market_cap": 130649804612,
-      "date": "2026-12-10"
+      "price": 148.86,
+      "change_pct": 2.54,
+      "market_cap": 133970725629,
+      "date": "2026-12-11"
     },
     "ARM": {
       "name": "ARM",
@@ -192,10 +192,10 @@
       "listed": true,
       "description": "チップ設計IPの大手。省電力かつ高性能なプロセッサアーキテクチャを、AI半導体を設計する世界中の企業へ供給。",
       "currency": "USD",
-      "price": 152.12,
-      "change_pct": -5.6,
-      "market_cap": 162768394775,
-      "date": "2026-12-10"
+      "price": 156.95,
+      "change_pct": 3.18,
+      "market_cap": 167936496734,
+      "date": "2026-12-11"
     },
     "QCOM": {
       "name": "Qualcomm",
@@ -204,10 +204,10 @@
       "listed": true,
       "description": "通信半導体大手。高い省電力性を誇るAIプロセッサ「Snapdragon」を擁し、エッジAI向けにチップを供給。",
       "currency": "USD",
-      "price": 151.96,
-      "change_pct": -5.6,
-      "market_cap": 162597207183,
-      "date": "2026-12-10"
+      "price": 155.65,
+      "change_pct": 2.43,
+      "market_cap": 166545493469,
+      "date": "2026-12-11"
     },
     "TSM": {
       "name": "TSMC",
@@ -216,10 +216,10 @@
       "listed": true,
       "description": "ファウンドリ（半導体受託製造）世界首位。最先端プロセスと「CoWoS」などのパッケージング技術でAI半導体を一手に製造。",
       "currency": "USD",
-      "price": 324.26,
-      "change_pct": -5.03,
-      "market_cap": 1681765783683,
-      "date": "2026-12-10"
+      "price": 330.97,
+      "change_pct": 2.07,
+      "market_cap": 1716566973155,
+      "date": "2026-12-11"
     },
     "AMKR": {
       "name": "Amkor",
@@ -228,10 +228,10 @@
       "listed": true,
       "description": "半導体後工程（OSAT）大手。高度な先端パッケージング技術を持ち、AI半導体やメモリの最終組み立てを担う。",
       "currency": "USD",
-      "price": 29.98,
-      "change_pct": -6.4,
-      "market_cap": 7429349352,
-      "date": "2026-12-10"
+      "price": 30.55,
+      "change_pct": 1.9,
+      "market_cap": 7570601084,
+      "date": "2026-12-11"
     },
     "ASX": {
       "name": "ASE Technology",
@@ -240,10 +240,10 @@
       "listed": true,
       "description": "後工程（OSAT）世界最大手。TSMC等と連携し、HBMを含む最先端AI半導体の2.5D/3Dパッケージングを供給。",
       "currency": "USD",
-      "price": 31.22,
-      "change_pct": -5.34,
-      "market_cap": 68920454674,
-      "date": "2026-12-10"
+      "price": 31.2,
+      "change_pct": -0.06,
+      "market_cap": 68876306397,
+      "date": "2026-12-11"
     },
     "000660.KS": {
       "name": "SK Hynix",
@@ -252,10 +252,10 @@
       "listed": true,
       "description": "韓国のメモリ大手。AI半導体に不可欠な高帯域メモリ（HBM）で先行し、製造ファウンドリへ優先供給。",
       "currency": "KRW",
-      "price": 1268000.0,
-      "change_pct": 3.17,
-      "market_cap": 894159774832000,
-      "date": "2026-12-10"
+      "price": 1165000.0,
+      "change_pct": -8.12,
+      "market_cap": 821526922460000,
+      "date": "2026-12-11"
     },
     "MU": {
       "name": "Micron",
@@ -264,10 +264,10 @@
       "listed": true,
       "description": "米国のメモリ大手。最先端のHBM3Eや高密度DRAM、SSDを開発し、データセンターやAIサーバー向けに供給。",
       "currency": "USD",
-      "price": 709.77,
-      "change_pct": -3.97,
-      "market_cap": 805542349504,
-      "date": "2026-12-10"
+      "price": 756.75,
+      "change_pct": 6.62,
+      "market_cap": 858861541362,
+      "date": "2026-12-11"
     },
     "005930.KS": {
       "name": "Samsung Electronics",
@@ -276,10 +276,10 @@
       "listed": true,
       "description": "メモリ世界首位。HBMの供給や最先端DRAMの製造に加え、自社でファウンドリ事業と先端パッケージングも垂直統合。",
       "currency": "KRW",
-      "price": 186900.0,
-      "change_pct": 2.47,
-      "market_cap": 1217079231433800,
-      "date": "2026-12-10"
+      "price": 175900.0,
+      "change_pct": -5.89,
+      "market_cap": 1145448030011800,
+      "date": "2026-12-11"
     },
     "285A.T": {
       "name": "キオクシア",
@@ -288,10 +288,10 @@
       "listed": true,
       "description": "NAND型フラッシュメモリ大手。AIの学習データ保存を支える大容量・高性能SSDをインフラ向けに供給。",
       "currency": "JPY",
-      "price": 9526.0,
-      "change_pct": 1.59,
-      "market_cap": 15224209248666,
-      "date": "2026-12-10"
+      "price": 8750.0,
+      "change_pct": -8.15,
+      "market_cap": 13984025921250,
+      "date": "2026-12-11"
     },
     "SNDK": {
       "name": "SanDisk",
@@ -300,10 +300,10 @@
       "listed": true,
       "description": "フラッシュメモリ専業（WDCから分離独立）。AIデータレイクやエッジデバイス向けの高速ストレージ製品を供給。",
       "currency": "USD",
-      "price": 85.43,
-      "change_pct": -8.55,
-      "market_cap": 97246243962,
-      "date": "2026-12-10"
+      "price": 85.59,
+      "change_pct": 0.19,
+      "market_cap": 97428369834,
+      "date": "2026-12-11"
     },
     "ASML": {
       "name": "ASML",
@@ -312,10 +312,10 @@
       "listed": true,
       "description": "露光装置世界首位。最先端AI半導体の微細化に不可欠な極端紫外線（EUV）露光装置を独占供給。",
       "currency": "USD",
-      "price": 1247.01,
-      "change_pct": -4.75,
-      "market_cap": 480619782215,
-      "date": "2026-12-10"
+      "price": 1313.11,
+      "change_pct": 5.3,
+      "market_cap": 506095885551,
+      "date": "2026-12-11"
     },
     "AMAT": {
       "name": "Applied Materials",
@@ -324,10 +324,10 @@
       "listed": true,
       "description": "半導体製造装置で世界最大級。成膜やイオン注入など広範なプロセス装置をロジック・メモリ製造に供給。",
       "currency": "USD",
-      "price": 296.9,
-      "change_pct": -8.92,
-      "market_cap": 235619075982,
-      "date": "2026-12-10"
+      "price": 309.87,
+      "change_pct": 4.37,
+      "market_cap": 245912035787,
+      "date": "2026-12-11"
     },
     "LRCX": {
       "name": "Lam Research",
@@ -336,10 +336,10 @@
       "listed": true,
       "description": "エッチング（微細加工）装置大手。AI半導体やHBMの3次元構造化に必須の精密加工装置を供給。",
       "currency": "USD",
-      "price": 177.87,
-      "change_pct": -7.22,
-      "market_cap": 222190039670,
-      "date": "2026-12-10"
+      "price": 182.15,
+      "change_pct": 2.41,
+      "market_cap": 227536490025,
+      "date": "2026-12-11"
     },
     "KLAC": {
       "name": "KLA",
@@ -348,10 +348,10 @@
       "listed": true,
       "description": "半導体検査・計測装置の世界的リーダー。製造プロセスの歩留まり向上のための欠陥検査システムをファウンドリ等へ供給。",
       "currency": "USD",
-      "price": 136.25,
-      "change_pct": -5.12,
-      "market_cap": 177528631768,
-      "date": "2026-12-10"
+      "price": 142.1,
+      "change_pct": 4.29,
+      "market_cap": 185150969966,
+      "date": "2026-12-11"
     },
     "8035.T": {
       "name": "東京エレクトロン",
@@ -360,10 +360,10 @@
       "listed": true,
       "description": "半導体製造装置の大手。塗布現像装置やエッチング装置で世界トップクラスのシェアを持つ。",
       "currency": "JPY",
-      "price": 8025.0,
-      "change_pct": -0.66,
-      "market_cap": 18165147564750,
-      "date": "2026-12-10"
+      "price": 7692.0,
+      "change_pct": -4.15,
+      "market_cap": 17361117758280,
+      "date": "2026-12-11"
     },
     "6857.T": {
       "name": "アドバンテスト",
@@ -372,10 +372,10 @@
       "listed": true,
       "description": "半導体検査装置（テスタ）世界大手。複雑化するAI半導体や高帯域メモリ（HBM）向けの試験装置で高シェア。",
       "currency": "JPY",
-      "price": 27015.0,
-      "change_pct": 0.95,
-      "market_cap": 19507635291630,
-      "date": "2026-12-10"
+      "price": 25500.0,
+      "change_pct": -5.61,
+      "market_cap": 18413647971000,
+      "date": "2026-12-11"
     },
     "6146.T": {
       "name": "ディスコ",
@@ -384,10 +384,10 @@
       "listed": true,
       "description": "半導体切断・研削装置で世界首位。HBMの極薄化やAIチップの切り出しに不可欠な精密加工装置を供給。",
       "currency": "JPY",
-      "price": 44950.0,
-      "change_pct": 0.09,
-      "market_cap": 4877408753750,
-      "date": "2026-12-10"
+      "price": 43310.0,
+      "change_pct": -3.65,
+      "market_cap": 4699456576750,
+      "date": "2026-12-11"
     },
     "4004.T": {
       "name": "レゾナック",
@@ -396,10 +396,10 @@
       "listed": true,
       "description": "半導体材料大手。AI半導体の先端パッケージングに必須な高性能封止材や熱制御材料で高い世界シェアを持つ。",
       "currency": "JPY",
-      "price": 14240.0,
-      "change_pct": 2.67,
-      "market_cap": 2701427537600,
-      "date": "2026-12-10"
+      "price": 12835.0,
+      "change_pct": -9.87,
+      "market_cap": 2434889216650,
+      "date": "2026-12-11"
     },
     "4062.T": {
       "name": "イビデン",
@@ -408,10 +408,10 @@
       "listed": true,
       "description": "電子部品大手。最先端AI半導体を実装するための高性能プラスチックパッケージ基板（ICパッケージ）を供給。",
       "currency": "JPY",
-      "price": 5874.0,
-      "change_pct": 2.55,
-      "market_cap": 3352028028030,
-      "date": "2026-12-10"
+      "price": 5379.0,
+      "change_pct": -8.43,
+      "market_cap": 3069553756005,
+      "date": "2026-12-11"
     },
     "4063.T": {
       "name": "信越化学",
@@ -420,10 +420,10 @@
       "listed": true,
       "description": "半導体シリコンウエハで世界首位。フォトレジストなど前工程に不可欠な高純度材料を製造企業へ広く供給。",
       "currency": "JPY",
-      "price": 5720.0,
-      "change_pct": -0.5,
-      "market_cap": 10388920873760,
-      "date": "2026-12-10"
+      "price": 5466.0,
+      "change_pct": -4.44,
+      "market_cap": 9927594667128,
+      "date": "2026-12-11"
     },
     "7741.T": {
       "name": "HOYA",
@@ -432,10 +432,10 @@
       "listed": true,
       "description": "光学技術大手。最先端のEUV露光に対応した回路原版（マスクブランクス）で世界シェアの大部分を握る。",
       "currency": "JPY",
-      "price": 24890.0,
-      "change_pct": 0.38,
-      "market_cap": 8254321127140,
-      "date": "2026-12-10"
+      "price": 24625.0,
+      "change_pct": -1.06,
+      "market_cap": 8166438640250,
+      "date": "2026-12-11"
     },
     "6920.T": {
       "name": "レーザーテック",
@@ -444,10 +444,10 @@
       "listed": true,
       "description": "検査装置メーカー。EUV露光用のフォトマスク欠陥検査装置を独占供給し、最先端半導体の歩留まりを支える。",
       "currency": "JPY",
-      "price": 37110.0,
-      "change_pct": 1.2,
-      "market_cap": 3329012482650,
-      "date": "2026-12-10"
+      "price": 36360.0,
+      "change_pct": -2.02,
+      "market_cap": 3261732521400,
+      "date": "2026-12-11"
     },
     "7735.T": {
       "name": "SCREEN HD",
@@ -456,10 +456,10 @@
       "listed": true,
       "description": "半導体洗浄装置で世界首位。微細化が進むAI半導体の製造工程において、ウエハの不純物を取り除く装置を供給。",
       "currency": "JPY",
-      "price": 7425.0,
-      "change_pct": -1.43,
-      "market_cap": 1405509056325,
-      "date": "2026-12-10"
+      "price": 7073.0,
+      "change_pct": -4.74,
+      "market_cap": 1338877515877,
+      "date": "2026-12-11"
     },
     "6315.T": {
       "name": "TOWA",
@@ -468,10 +468,10 @@
       "listed": true,
       "description": "半導体成形装置大手。HBM（高帯域メモリ）の製造プロセスに不可欠なコンプレッション・モールディング装置で世界首位。",
       "currency": "JPY",
-      "price": 2439.0,
-      "change_pct": -3.14,
-      "market_cap": 183028042872,
-      "date": "2026-12-10"
+      "price": 2338.0,
+      "change_pct": -4.14,
+      "market_cap": 175448775824,
+      "date": "2026-12-11"
     },
     "6594.T": {
       "name": "ニデック",
@@ -480,10 +480,10 @@
       "listed": true,
       "description": "モーター世界大手。AIデータセンターの熱問題を解決する、高効率な水冷冷却システムやファンをサーバー向けに供給。",
       "currency": "JPY",
-      "price": 1763.0,
-      "change_pct": 2.86,
-      "market_cap": 2023885608912,
-      "date": "2026-12-10"
+      "price": 1725.0,
+      "change_pct": -2.16,
+      "market_cap": 1980262436400,
+      "date": "2026-12-11"
     },
     "6504.T": {
       "name": "富士電機",
@@ -492,10 +492,10 @@
       "listed": true,
       "description": "重電大手。AIデータセンターの安定稼働に不可欠な、大容量の不停電電源装置（UPS）や受配電設備を供給。",
       "currency": "JPY",
-      "price": 11475.0,
-      "change_pct": 0.57,
-      "market_cap": 1676000999700,
-      "date": "2026-12-10"
+      "price": 11125.0,
+      "change_pct": -3.05,
+      "market_cap": 1624881143500,
+      "date": "2026-12-11"
     },
     "5803.T": {
       "name": "フジクラ",
@@ -504,10 +504,10 @@
       "listed": true,
       "description": "電線・光ファイバー大手。データセンター向け超多芯光ケーブルで世界最高水準の実装密度を実現。",
       "currency": "JPY",
-      "price": 2390.0,
-      "change_pct": 0.17,
-      "market_cap": 3958314317010,
-      "date": "2026-12-10"
+      "price": 2287.0,
+      "change_pct": -4.31,
+      "market_cap": 3787725875733,
+      "date": "2026-12-11"
     },
     "5802.T": {
       "name": "住友電工",
@@ -516,10 +516,10 @@
       "listed": true,
       "description": "非鉄金属・電線大手。データセンター内の超高速通信を支える光ファイバーケーブルや光コネクタ、関連部品を供給。",
       "currency": "JPY",
-      "price": 1499.5,
-      "change_pct": 2.74,
-      "market_cap": 4678855337508,
-      "date": "2026-12-10"
+      "price": 1423.0,
+      "change_pct": -5.1,
+      "market_cap": 4440154148232,
+      "date": "2026-12-11"
     },
     "SMCI": {
       "name": "Supermicro",
@@ -528,10 +528,10 @@
       "listed": true,
       "description": "AIサーバー大手。NVIDIA製GPUを高密度に実装した水冷対応サーバーを、ハイパースケーラー等へ迅速に供給。",
       "currency": "USD",
-      "price": 22.37,
-      "change_pct": -6.28,
-      "market_cap": 14746916753,
-      "date": "2026-12-10"
+      "price": 21.58,
+      "change_pct": -3.53,
+      "market_cap": 14226126529,
+      "date": "2026-12-11"
     },
     "DELL": {
       "name": "Dell",
@@ -540,10 +540,10 @@
       "listed": true,
       "description": "ITインフラ大手。企業やハイパースケーラー向けに、最新のAI半導体を搭載した高性能サーバーやストレージシステムを供給。",
       "currency": "USD",
-      "price": 329.99,
-      "change_pct": -6.79,
-      "market_cap": 240057370729,
-      "date": "2026-12-10"
+      "price": 300.8,
+      "change_pct": -8.85,
+      "market_cap": 187558463710,
+      "date": "2026-12-11"
     },
     "GLW": {
       "name": "Corning",
@@ -552,10 +552,10 @@
       "listed": true,
       "description": "特殊ガラス大手。AIデータセンター内部の膨大なデータ通信を処理する、超高密度光ファイバーや接続ソリューションを供給。",
       "currency": "USD",
-      "price": 108.51,
-      "change_pct": 1.55,
-      "market_cap": 87035968538,
-      "date": "2026-12-09"
+      "price": 101.88,
+      "change_pct": 0.83,
+      "market_cap": 87759542313,
+      "date": "2026-12-11"
     },
     "VRT": {
       "name": "Vertiv",
@@ -564,10 +564,10 @@
       "listed": true,
       "description": "物理インフラ大手。AIサーバーの排熱を管理する液冷・空冷システムや、データセンター用の電力管理ソリューションを供給。",
       "currency": "USD",
-      "price": 170.46,
-      "change_pct": -7.87,
-      "market_cap": 65637401948,
-      "date": "2026-12-10"
+      "price": 172.29,
+      "change_pct": 1.07,
+      "market_cap": 66342057348,
+      "date": "2026-12-11"
     },
     "ALAB": {
       "name": "Astera Labs",
@@ -576,10 +576,10 @@
       "listed": true,
       "description": "接続半導体メーカー。AIサーバー内のGPUとメモリ、ネットワーク間のデータ転送ボトルネックを解消するICを供給。",
       "currency": "USD",
-      "price": 179.5,
-      "change_pct": -6.6,
-      "market_cap": 31373382462,
-      "date": "2026-12-10"
+      "price": 187.07,
+      "change_pct": 4.22,
+      "market_cap": 32696484050,
+      "date": "2026-12-11"
     },
     "ANET": {
       "name": "Arista Networks",
@@ -588,10 +588,10 @@
       "listed": true,
       "description": "ネットワーク機器大手。AIクラスター内の膨大な通信を低遅延で処理する高速イーサネットスイッチを供給。",
       "currency": "USD",
-      "price": 188.07,
-      "change_pct": -3.55,
-      "market_cap": 237608086396,
-      "date": "2026-12-10"
+      "price": 189.56,
+      "change_pct": 0.79,
+      "market_cap": 239490543538,
+      "date": "2026-12-11"
     },
     "WDC": {
       "name": "Western Digital",
@@ -600,10 +600,10 @@
       "listed": true,
       "description": "ストレージ大手。AIの学習・推論に用いる大量のデータを保管する、DC向けの大容量ニアラインHDDを供給。",
       "currency": "USD",
-      "price": 296.74,
-      "change_pct": -5.83,
-      "market_cap": 111076683187,
-      "date": "2026-12-10"
+      "price": 303.89,
+      "change_pct": 2.41,
+      "market_cap": 113753103699,
+      "date": "2026-12-11"
     },
     "9984.T": {
       "name": "ソフトバンクG",
@@ -612,10 +612,10 @@
       "listed": true,
       "description": "投資会社・通信キャリア。傘下にArm（チップ設計IP）を持ち、AI分野ではStargateプロジェクトを主導。",
       "currency": "JPY",
-      "price": 3458.0,
-      "change_pct": 4.79,
-      "market_cap": 19708202440654,
-      "date": "2026-12-10"
+      "price": 3318.0,
+      "change_pct": -4.05,
+      "market_cap": 18910299507834,
+      "date": "2026-12-11"
     },
     "AAPL": {
       "name": "Apple",
@@ -624,10 +624,10 @@
       "listed": true,
       "description": "スマホ・IT大手。独自AI「Apple Intelligence」を展開し、高性能な自社製SoCを搭載したエッジ端末を通じてAIを普及。",
       "currency": "USD",
-      "price": 341.43,
-      "change_pct": -3.08,
-      "market_cap": 4961722793823,
-      "date": "2026-12-10"
+      "price": 338.65,
+      "change_pct": -0.81,
+      "market_cap": 4921323345602,
+      "date": "2026-12-11"
     },
     "9432.T": {
       "name": "NTT",
@@ -636,10 +636,10 @@
       "listed": true,
       "description": "通信最大手。超低消費電力・低遅延の光ネットワーク技術「IOWN」を推進し、分散型AIデータセンター基盤を構築。",
       "currency": "JPY",
-      "price": 174.9,
-      "change_pct": -0.46,
-      "market_cap": 14094213291480,
-      "date": "2026-12-10"
+      "price": 175.7,
+      "change_pct": 0.46,
+      "market_cap": 14158681067574,
+      "date": "2026-12-11"
     },
     "7203.T": {
       "name": "トヨタ",
@@ -648,10 +648,10 @@
       "listed": true,
       "description": "自動車世界大手。自動運転技術やモビリティ分野において、完成された生成AIモデルをフィジカルな車両に実装・統合。",
       "currency": "JPY",
-      "price": 3373.0,
-      "change_pct": 0.15,
-      "market_cap": 39585691148637,
-      "date": "2026-12-10"
+      "price": 3365.0,
+      "change_pct": -0.24,
+      "market_cap": 39491802761685,
+      "date": "2026-12-11"
     },
     "6758.T": {
       "name": "ソニー",
@@ -660,10 +660,10 @@
       "listed": true,
       "description": "エンタメ・半導体大手。世界首位のイメージセンサーにAI処理機能を組み込み、高度なエッジAIソリューションを展開。",
       "currency": "JPY",
-      "price": 4118.0,
-      "change_pct": -1.95,
-      "market_cap": 23946537313246,
-      "date": "2026-12-10"
+      "price": 4091.0,
+      "change_pct": -0.66,
+      "market_cap": 23789529904927,
+      "date": "2026-12-11"
     },
     "TSLA": {
       "name": "Tesla",
@@ -672,10 +672,10 @@
       "listed": true,
       "description": "EV・AI企業。自動運転チップを自社設計し、大規模計算インフラを運用。人型ロボット「Optimus」などフィジカルAIを主導。",
       "currency": "USD",
-      "price": 347.87,
-      "change_pct": -0.33,
-      "market_cap": 1375045887374,
-      "date": "2026-12-10"
+      "price": 349.17,
+      "change_pct": 0.37,
+      "market_cap": 1380184545081,
+      "date": "2026-12-11"
     }
   },
   "islands": [
@@ -1263,18 +1263,18 @@
     "total_companies": 56,
     "listed": 54,
     "unlisted": 2,
-    "up_count": 17,
-    "down_count": 37,
+    "up_count": 26,
+    "down_count": 28,
     "unchanged_count": 0,
     "top_gainer": {
-      "name": "ソフトバンクG",
-      "ticker": "9984.T",
-      "change_pct": 4.79
+      "name": "Broadcom",
+      "ticker": "AVGO",
+      "change_pct": 8.72
     },
     "top_loser": {
-      "name": "Applied Materials",
-      "ticker": "AMAT",
-      "change_pct": -8.92
+      "name": "レゾナック",
+      "ticker": "4004.T",
+      "change_pct": -9.87
     }
   }
 }
