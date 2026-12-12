@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-12T07:30:59+09:00",
+    "generated_at": "2026-12-13T07:31:08+09:00",
     "status": "complete",
     "site_name": "生成AIサプライチェーンの有向グラフ"
   },
@@ -434,7 +434,7 @@
       "currency": "JPY",
       "price": 24625.0,
       "change_pct": -1.06,
-      "market_cap": 8166438640250,
+      "market_cap": 8138442477750,
       "date": "2026-12-11"
     },
     "6920.T": {
@@ -650,7 +650,7 @@
       "currency": "JPY",
       "price": 3365.0,
       "change_pct": -0.24,
-      "market_cap": 39491802761685,
+      "market_cap": 39481198418460,
       "date": "2026-12-11"
     },
     "6758.T": {
