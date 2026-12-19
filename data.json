@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-19T07:31:13+09:00",
+    "generated_at": "2026-12-20T07:31:00+09:00",
     "status": "complete",
     "site_name": "生成AIサプライチェーンの有向グラフ"
   },
@@ -110,7 +110,7 @@
       "currency": "USD",
       "price": 480.88,
       "change_pct": 1.38,
-      "market_cap": 91619662930,
+      "market_cap": 91506060799,
       "date": "2026-12-18"
     },
     "CDNS": {
@@ -182,7 +182,7 @@
       "currency": "USD",
       "price": 175.2,
       "change_pct": -0.84,
-      "market_cap": 157676142853,
+      "market_cap": 157555391511,
       "date": "2026-12-18"
     },
     "ARM": {
@@ -266,7 +266,7 @@
       "currency": "USD",
       "price": 806.37,
       "change_pct": -6.22,
-      "market_cap": 915176976432,
+      "market_cap": 911726328113,
       "date": "2026-12-18"
     },
     "005930.KS": {
